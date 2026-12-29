@@ -1,4 +1,4 @@
-/* 「自分と技術の歩み」 — ダーク基調。ライトは OS 設定かトグルで切り替える */
+/* Commit by Commit（/history/）— ダーク基調。ライトは OS 設定かトグルで切り替える */
 :root {
   --bg: #0b0d12;
   --bg-2: #11141b;
@@ -215,7 +215,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .evidence summary::before { content: "▸"; transition: transform .15s; }
 .evidence[open] summary::before { transform: rotate(90deg); }
 .count { font-family: var(--mono); font-size: 12px; padding: 0 7px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--line); }
-.cards { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.cards { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 10px; }
 .card { border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); transition: border-color .15s, transform .15s; }
 .card > div, .card > p, .card > ul { margin-left: 14px; margin-right: 14px; }
 .card > .card__head { margin-top: 12px; }

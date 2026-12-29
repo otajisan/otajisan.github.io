@@ -8,7 +8,7 @@ GitHub のプロフィール（https://github.com/otajisan）に表示される 
 
 | パス | 内容 |
 |---|---|
-| [`/history/`](https://otajisan.github.io/history/) | 📜 自分と技術の歩み — これまでのリポジトリ、Qiita・Zenn の記事、connpass で運営してきた勉強会から、時期ごとに取り組んできた技術をまとめたページ |
+| [`/history/`](https://otajisan.github.io/history/) | 📜 Commit by Commit — これまでのリポジトリ、Qiita・Zenn の記事、connpass で運営してきた勉強会から、時期ごとに取り組んできた技術をまとめたページ |
 
 ## 構成
 
